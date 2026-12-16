@@ -53,7 +53,8 @@ module "enrich_pubsub" {
 
   accept_limited_use_license = true
 
-  name = "enrich-server"
+  name       = "enrich-server"
+  project_id = var.project_id
 
   network    = var.network
   subnetwork = var.subnetwork
@@ -106,7 +107,8 @@ module "enrich_pubsub" {
 
   accept_limited_use_license = true
 
-  name = "enrich-server"
+  name       = "enrich-server"
+  project_id = var.project_id
 
   network    = var.network
   subnetwork = var.subnetwork
@@ -158,7 +160,8 @@ module "enrich_pubsub" {
 
   accept_limited_use_license = true
 
-  name = "enrich-server"
+  name       = "enrich-server"
+  project_id = var.project_id
 
   network    = var.network
   subnetwork = var.subnetwork
