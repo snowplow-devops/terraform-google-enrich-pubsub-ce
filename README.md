@@ -29,21 +29,21 @@ By default this module enables 5 enrichments which you can find in the `template
 ```hcl
 module "raw_topic" {
   source  = "snowplow-devops/pubsub-topic/google"
-  version = "0.3.0"
+  version = "0.3.3"
 
   name = "raw-topic"
 }
 
 module "bad_1_topic" {
   source  = "snowplow-devops/pubsub-topic/google"
-  version = "0.3.0"
+  version = "0.3.3"
 
   name = "bad-1-topic"
 }
 
 module "enriched_topic" {
   source  = "snowplow-devops/pubsub-topic/google"
-  version = "0.3.0"
+  version = "0.3.3"
 
   name = "enriched-topic"
 }
