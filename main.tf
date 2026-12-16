@@ -1,6 +1,6 @@
 locals {
   module_name    = "enrich-pubsub-ce"
-  module_version = "0.5.1"
+  module_version = "0.5.3"
 
   app_name    = "enrich-pubsub"
   app_version = var.app_version
